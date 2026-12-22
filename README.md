@@ -14,7 +14,7 @@ Encuentra en un solo lugar las convocatorias del Estado peruano (Bienes, Servici
 >
 > ⏳ Si nadie la ha usado en un rato, la primera carga puede tardar cerca de un minuto.
 
-![Tabla de convocatorias](img/convocatorias.png)
+![Tabla de convocatorias](img/convocatorias-oscuro.png)
 
 ## ✨ Qué puedes hacer
 
@@ -43,27 +43,11 @@ Solo se descuenta una consulta por cada producto, entidad o empresa **distinta**
 
 ### Análisis de competencia
 
-![Análisis de competencia](img/competencia.png)
+![Análisis de competencia](img/competencia-oscuro.png)
 
 ### Tablero de indicadores
 
-![Tablero de indicadores](img/tablero.png)
-
-## 🌙 Modo oscuro
-
-Cambia entre modo claro y oscuro con el botón de la esquina superior derecha.
-
-### Convocatorias
-
-![Tabla de convocatorias en modo oscuro](img/convocatorias-oscuro.png)
-
-### Competencia
-
-![Análisis de competencia en modo oscuro](img/competencia-oscuro.png)
-
-### Indicadores
-
-![Tablero de indicadores en modo oscuro](img/tablero-oscuro.png)
+![Tablero de indicadores](img/tablero-oscuro.png)
 
 ## ℹ️ Información importante
 
