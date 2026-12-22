@@ -49,6 +49,22 @@ Solo se descuenta una consulta por cada producto, entidad o empresa **distinta**
 
 ![Tablero de indicadores](img/tablero.png)
 
+## 🌙 Modo oscuro
+
+Cambia entre modo claro y oscuro con el botón de la esquina superior derecha.
+
+### Convocatorias
+
+![Tabla de convocatorias en modo oscuro](img/convocatorias-oscuro.png)
+
+### Competencia
+
+![Análisis de competencia en modo oscuro](img/competencia-oscuro.png)
+
+### Indicadores
+
+![Tablero de indicadores en modo oscuro](img/tablero-oscuro.png)
+
 ## ℹ️ Información importante
 
 - Los datos provienen de fuentes públicas del OECE y de PLADICOP / SEACE. Antes de postular, verifica siempre la ficha oficial del proceso.
